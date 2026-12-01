@@ -118,7 +118,7 @@
           .px-4.pcus-1
             p.mb-3.text-white La comprensión de los ataques técnicos debe complementarse con una mirada social y organizacional. El cibercrimen no corresponde únicamente a acciones aisladas realizadas por individuos con conocimientos avanzados. También puede involucrar redes, servicios ilícitos, intermediarios y economías digitales que facilitan la especialización de tareas.
 
-            p.mb-0.text-white INTERPOL señala que el delito digital ha evolucionado desde incidentes aislados hacia una economía clandestina sofisticada que afecta a personas, empresas y organizaciones. Esta transformación exige respuestas coordinadas y capacidad de prevención en diferentes niveles (INTERPOL. (s. f.)).
+            p.mb-0.text-white INTERPOL señala que el delito digital ha evolucionado desde incidentes aislados hacia una economía clandestina sofisticada que afecta a personas, empresas y organizaciones. Esta transformación exige respuestas coordinadas y capacidad de prevención en diferentes niveles (INTERPOL, s. f.).
         .col-sm-12.col-lg-5.d-none.d-lg-block.px-0
           img(src='@/assets/curso/temas/t3/7.png')
       

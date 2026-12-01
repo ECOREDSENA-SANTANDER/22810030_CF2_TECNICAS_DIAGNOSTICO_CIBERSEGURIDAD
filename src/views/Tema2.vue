@@ -85,6 +85,11 @@
             p.mb-0 Permite identificar cómo se detectan cambios, comportamientos anómalos o condiciones que requieren revisión.
           .col-sm-12.col-lg-5.d-none.d-lg-block
             img(src='@/assets/curso/temas/t2/10.png')
+        .row.justify-content-center.align-items-center(titulo="Seguridad del dispositivo")
+          .col-sm-12.col-lg-5
+            p.mb-0 Permite revisar la protección de la integridad del hardware y del software, así como el uso seguro de los recursos del sistema, la gestión de las comunicaciones y la ejecución de código. 
+          .col-sm-12.col-lg-5.d-none.d-lg-block
+            img(src='@/assets/curso/temas/t2/22.png')
       
       p.mb-0(data-aos='fade-right') Estas capacidades permiten formular preguntas útiles durante el diagnóstico: ¿el dispositivo puede identificarse de forma única?, ¿se pueden modificar sus configuraciones de seguridad?, ¿recibe actualizaciones?, ¿qué interfaces se encuentran habilitadas?, ¿cómo se detectan cambios o comportamientos anómalos?
 

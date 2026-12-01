@@ -314,7 +314,7 @@ export default {
     },
     {
       referencia:
-        'OWASP Foundation. (2025a). OWASP Application Security Verification Standard 5.0.',
+        'OWASP Foundation. (2025). OWASP Application Security Verification Standard 5.0.',
     },
     {
       referencia:
@@ -377,12 +377,12 @@ export default {
       titulo: 'VALIDACIÓN RECURSO EDUCATIVO DIGITAL',
       autores: [
         {
-          nombre: 'Laura Paola Gelvez Manosalva',
+          nombre: 'Sandra Liliana Cristancho Cruz',
           cargo: 'Validadora y vinculadora de recursos educativos digitales',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Sandra Liliana Cristancho Cruz',
+          nombre: 'Laura Paola Gelvez Manosalva',
           cargo: 'Evaluadora de contenidos inclusivos y accesibles',
           centro: 'Centro Agroturístico - Regional Santander',
         },
